@@ -1,0 +1,91 @@
+{"attributes" : {
+	"default" : [
+		{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gender", "check_function" : "check_name_gender"}]},
+		{"reference" : "birth_year", "value" : "year", "conflicts_with": [{"reference" : "has_age_dependent_name", "check_function" : "check_age_dependent_name"}]},
+		{"reference" : "has_height", "value" : "height"},
+		{"reference" : "favorite_food", "value": "food"},
+		{"reference" : "has_living_room_verb", "value": "living_room_verb"},
+		{"reference" : "has_shirt_color", "value": "color"},
+		{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+	],
+	"special": [
+		{"reference" : "has_gender", "value" : "gender"},
+		{"reference" : "has_age_dependent_name", "value" : "age_dependent_name"}
+	]
+},
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : "Tên [person] của tôi là [has_name]."},
+	{"template" : "My [person] is called [has_name].", "requires" : ["has_name"], "translation" : "[person] của tôi gọi là [has_name]."},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "translation" : "[person] của tôi cao [has_height]."},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : "[person] của tôi sinh năm [birth_year]."},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : "Món ăn yêu thích của [person] của tôi là [favorite_food]."},
+	{"template" : "My [person]'s least favorite food is [least_favorite_food].", "requires" : ["least_favorite_food"], "translation" : "Món ăn ít được yêu thích nhất của [person] của tôi là [least_favorite_food]."},
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "translation" : "[person] của tôi [has_living_room_verb] trong phòng khách."},
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "translation" : "[person] của tôi đang mặc áo sơ mi [has_shirt_color]."},
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "translation" : "Áo sơ mi của [person] của tôi là [has_shirt_color]"}
+],
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : "Tên [person] của tôi là gì?"},
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : "[person] của tôi cao bao nhiêu?"},
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : "[person] của tôi sinh ra năm nào?"},
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : "Món ăn yêu thích của [person] của tôi là gì?"},
+	{"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : "Món ăn của [person] của tôi ít yêu thích nhất là gì?"},
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "answer_function" : "requires", "translation" : "Áo của [person] của tôi màu gì?"},
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "answer_function" : "requires", "translation" : "[person] của tôi đang làm gì trong phòng khách?"}
+],
+"post_corrections" : {},
+"values": {
+	"name" : [
+		{"surface_form" : "Son", "constraints" : {"gender" : "masculine"}, "translation" : "Son"},
+		{"surface_form" : "Hung", "constraints" : {"gender" : "masculine"}, "translation" : "Hung"},
+		{"surface_form" : "Long", "constraints" : {"gender" : "masculine"}, "translation" : "Long"},
+		{"surface_form" : "Trang", "constraints" : {"gender" : "feminine"}, "translation" : "Trang"},
+		{"surface_form" : "Thao", "constraints" : {"gender" : "feminine"}, "translation" : "Thao"},
+		{"surface_form" : "Mai", "constraints" : {"gender" : "feminine"}, "translation" : "Mai"}
+		
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : "1990"},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : "1987"},
+		{"surface_form" : "1998", "constraints" : {}, "translation" : "1998"},
+		{"surface_form" : "1973", "constraints" : {}, "translation" : "1973"},
+		{"surface_form" : "2004", "constraints" : {}, "translation" : "2004"}
+	],
+	"height" :[
+		{"surface_form" : "5 foot 6 inches", "constraints" : {}, "translation" : "1 mét và 67 centimet", "alt_translation_forms": ["1,67m", "1.67m", "1 mét 67 centimet"]},
+		{"surface_form" : "5 foot 11 inches", "constraints" : {}, "translation" : "1 mét và 80 centimet", "alt_translation_forms": ["1,80m", "1.80m", "1 mét 80 centimet"]},
+		{"surface_form" : "5 foot 3 inches", "constraints" : {}, "translation" : "1 mét và 60 centimet", "alt_translation_forms": ["1,60m", "1.60m", "1 mét 60 centimet"]},
+		{"surface_form" : "6 foot 2 inches", "constraints" : {}, "translation" : "1 mét và 88 centimet", "alt_translation_forms": ["1,88m", "1.88m", "1 mét 88 centimet"]},
+		{"surface_form" : "5 foot 8 inches", "constraints" : {}, "translation" : "1 mét và 72 centimet", "alt_translation_forms": ["1,72m", "1.72m", "1 mét 72 centimet"]}
+	],
+	"food" : [
+		{"surface_form" : "pho", "constraints" : {}, "translation" : "Phở"},
+		{"surface_form" : "banh mi", "constraints" : {}, "translation" : "Bánh mì"},
+		{"surface_form" : "Bún bò Huế", "constraints" : {}, "translation" : "Bún bò Huế"},
+		{"surface_form" : "Bánh cuốn", "constraints" : {}, "translation" : "Bánh cuốn"},
+		{"surface_form" : "Bánh xèo", "constraints" : {}, "translation" : "Bánh xèo"}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : "màu đỏ", "alt_translation_forms": ["đỏ"]},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : "màu xanh", "alt_translation_forms": ["xanh"]},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : "màu vàng", "alt_translation_forms": ["vàng"]},
+		{"surface_form" : "black", "constraints" : {}, "translation" : "màu đen", "alt_translation_forms": ["đen"]},
+		{"surface_form" : "white", "constraints" : {}, "translation" : "màu trắng", "alt_translation_forms": ["trắng"]}
+	],
+	"living_room_verb": [
+		{"surface_form" : "sitting", "constraints" : {}, "translation" : "ngồi"},
+		{"surface_form" : "standing", "constraints" : {}, "translation" : "đứng"},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : "đọc"},
+		{"surface_form" : "sleeping", "constraints" : {}, "translation" : "ngủ"},
+		{"surface_form" : "laughing", "constraints" : {}, "translation" : "cười"}
+	],
+	"gender": [
+		{"surface_form" : "masculine", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "feminine", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+	],
+	"age_dependent_name": [
+		{"surface_form" : "True", "constraints" : {"age_dependent_name" : "True"}, "translation" : ""},
+		{"surface_form" : "False", "constraints" : {"age_dependent_name" : "False"}, "translation" : ""}
+	]
+},
+"excluded": [{"template" : "My [person]'s favorite food is [favorite_food] but their least favorite food is [least_favorite_food].", "requires" : ["favorite_food", "least_favorite_food"], "translation" : "Món ăn yêu thích của [person] của tôi là [favorite_food] nhưng món ăn của [person] ít yêu thích nhất là [least_favorite_food]."}]}

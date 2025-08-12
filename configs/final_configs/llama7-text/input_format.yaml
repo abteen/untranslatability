@@ -1,0 +1,2 @@
+input_prompt: "Answer the question written in {language} below using the information in the context. If the answer is unclear, reply with the option for 'not answerable'. Here is the information and question:\n"
+answer_prompt: "Choose from [A], [B], or [C]. Answer: "

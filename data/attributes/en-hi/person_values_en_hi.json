@@ -1,0 +1,229 @@
+{
+	"values": [
+		{
+			"original": "ताऊ",
+			"transliterated": "taoo",
+			"english_specific": "older paternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [1,2],
+			"id": 0
+		},
+		{
+			"original": "चाचा",
+			"transliterated": "chacha",
+			"english_specific": "younger paternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [0,2],
+			"id": 1
+		},
+		{
+			"original": "मामा",
+			"transliterated": "mama",
+			"english_specific": "maternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_formal_name" : "True"}],
+			"conflict": [0,1],
+			"id": 2
+		},
+		{
+			"original": "फूफू",
+			"transliterated": "phuphu",
+			"english_specific": "paternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_formal_name" : "True"}],
+			"conflict": [4],
+			"id": 3
+		},
+		{
+			"original": "मौसी",
+			"transliterated": "mowsee",
+			"english_specific": "maternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_formal_name" : "True"}],
+			"conflict": [3],
+			"id": 4
+		},
+		{
+			"original": "नाना",
+			"transliterated": "nana",
+			"english_specific": "maternal grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [6],
+			"id": 5
+		},
+		{
+			"original": "दादा",
+			"transliterated": "dada",
+			"english_specific": "paternal grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [5],
+			"id": 6
+		},
+		{
+			"original": "नानी",
+			"transliterated": "nani",
+			"english_specific": "maternal grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [8],
+			"id": 7
+		},
+		{
+			"original": "दादी",
+			"transliterated": "dadi",
+			"english_specific": "paternal grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "True"}],
+			"conflict": [7],
+			"id": 8
+		},
+		{
+			"original": "माँ",
+			"transliterated": "maa",
+			"english_specific": "mother",
+			"english_general": "mother",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_formal_name" : "False"}],
+			"conflict": [],
+			"id": 9
+		},
+		{
+			"original": "पिता",
+			"transliterated": "pita",
+			"english_specific": "father",
+			"english_general": "father",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_formal_name" : "False"}],
+			"conflict": [],
+			"id": 10
+		},
+		{
+			"original": "छोटी बहन",
+			"transliterated": "choti bahan",
+			"english_specific": "younger sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [12],
+			"id": 11
+		},
+		{
+			"original": "बड़ी बहन",
+			"transliterated": "badi bahan",
+			"english_specific": "older sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [11],
+			"id": 12
+		},
+		{
+			"original": "छोटा भाई",
+			"transliterated": "chota bhai",
+			"english_specific": "younger brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [14],
+			"id": 13
+		},
+		{
+			"original": "बड़ा भाई",
+			"transliterated": "bada bhai",
+			"english_specific": "older brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [13],
+			"id": 14
+		},
+		{
+			"original": "बेटी",
+			"transliterated": "beti",
+			"english_specific": "daughter",
+			"english_general": "daughter",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [],
+			"id": 15
+		},
+		{
+			"original": "बेटा",
+			"transliterated": "beta",
+			"english_specific": "son",
+			"english_general": "son",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [],
+			"id": 16
+		},
+		{
+			"original": "मौसेरे भाई",
+			"transliterated": "mowsera bhai",
+			"english_specific": "maternal aunt's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [18, 19, 20, 21, 22, 23, 24],
+			"id": 17
+		},
+		{
+			"original": "चचेरे भाई",
+			"transliterated": "chachera bhai",
+			"english_specific": "paternal uncle's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 19, 20, 21, 22, 23, 24],
+			"id": 18
+		},
+		{
+			"original": "ममेरे भाई",
+			"transliterated": "mamera bhai",
+			"english_specific": "maternal uncle's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 20, 21, 22, 23, 24],
+			"id": 19
+		},
+		{
+			"original": "फुफेरे भाई",
+			"transliterated": "phuphera bhai",
+			"english_specific": "paternal aunt's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 19, 21, 22, 23, 24],
+			"id": 20
+		},
+		{
+			"original": "मौसेरी बहन",
+			"transliterated": "mowseri bahan",
+			"english_specific": "maternal aunt's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 19, 20, 22, 23, 24],
+			"id": 21
+		},
+		{
+			"original": "चचेरी बहन",
+			"transliterated": "chacheri bahan",
+			"english_specific": "paternal uncle's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 19, 20, 21, 23, 24],
+			"id": 22
+		},
+		{
+			"original": "ममेरी बहन",
+			"transliterated": "mameri bahan",
+			"english_specific": "maternal uncle's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 19, 20, 21, 22, 24],
+			"id": 23
+		},
+		{
+			"original": "फुफेरी बहन",
+			"transliterated": "phupheri bahan",
+			"english_specific": "paternal aunt's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}, {"has_formal_name" : "False"}],
+			"conflict": [17, 18, 19, 20, 21, 22, 23],
+			"id": 24
+		}
+	]
+}

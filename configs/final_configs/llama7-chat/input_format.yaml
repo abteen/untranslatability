@@ -1,0 +1,2 @@
+system_prompt: "Answer the question using the given context. Respond with the letter corresponding to the correct answer choice."
+input_prompt: "I'm trying to answer a question in {language} using only the information found in the context below. If the answer is unclear, reply with the option for 'not answerable'. Here is the information and question:\n"

@@ -1,0 +1,87 @@
+{"attributes" : {
+	"default" : [
+	{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gender", "check_function" : "check_name_gender"}]},
+	{"reference" : "birth_year", "value" : "year"},
+	{"reference" : "has_height", "value" : "height"},
+	{"reference" : "favorite_food", "value": "food"},
+	{"reference" : "has_living_room_verb", "value": "living_room_verb"},
+	{"reference" : "has_shirt_color", "value": "color"},
+	{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+	],
+	"special": [
+		{"reference" : "has_gender", "value" : "gender"},
+		{"reference" : "has_age_dependent_name", "value" : "age_dependent_name"}
+	]
+},
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : "اسم [person] من [has_name] است.", "post_corrections" : []},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"],  "translation" : "قد [person] من [has_height] است."},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : "[person] من در سال [birth_year] به دنیا آمده است."},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : "غذای مورد علاقه [person] من [favorite_food] است."},
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "translation" : "[person] من در اتاق نشیمن [has_living_room_verb]."},
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "translation" : "[person] من پیراهن [has_shirt_color] پوشیده است."},
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "translation" : "پیراهن [person] من [has_shirt_color] است."}
+],
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : "اسم [person] من چیست؟"}, 
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : "قد [person] من چقدر است؟"}, 
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : "[person] من کی به دنیا آمده است؟"}, 
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : "غذای مورد علاقه [person] من چیست؟"}, 
+	{"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : "[person] من چه غذایی را به اندازه بقیه غذاها دوست ندارد؟"}, 
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "answer_function" : "requires", "translation" : "پیراهن [person] من چه رنگی است؟"}, 
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "answer_function" : "requires", "translation" : "[person] من در اتاق نشیمن چه کار می‌کند؟"} 
+],
+"post_corrections" : {},
+"values": {
+	"name" : [
+		{"surface_form" : "Ali", "constraints" : {"gender" : "masculine"}, "translation" : "علی", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Sena", "constraints" : {"gender" : "masculine"}, "translation" : "سینا", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Ava", "constraints" : {"gender" : "feminine"}, "translation" : "آوا", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Mojghan", "constraints" : {"gender" : "feminine"}, "translation" : "مژگان", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Sheyda", "constraints" : {"gender" : "feminine"}, "translation" : "شیدا", "alt_surface_forms": [], "alt_translation_forms": []}
+		
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : "1990"},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : "1987"},
+		{"surface_form" : "1998", "constraints" : {}, "translation" : "1998"},
+		{"surface_form" : "1973", "constraints" : {}, "translation" : "1973"},
+		{"surface_form" : "2004", "constraints" : {}, "translation" : "2004"}
+	],
+	"height" :[
+		{"surface_form" : "5 foot 6 inches", "constraints" : {}, "translation" : "5 فوت و 6 اینچ", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "5 foot 11 inches", "constraints" : {}, "translation" : "5 فوت و 11 اینچ", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "5 foot 3 inches", "constraints" : {}, "translation" : "5 فوت و 3 اینچ", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "6 foot 2 inches", "constraints" : {}, "translation" : "6 فوت و 2 اینچ", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "5 foot 8 inches", "constraints" : {}, "translation" : "5 فوت و 8 اینچ", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"food" : [
+		{"surface_form" : "pizza", "constraints" : {}, "translation" : "پیتزا", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "hamburgers", "constraints" : {}, "translation" : "همبرگر", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "pasta", "constraints" : {}, "translation" : "پاستا", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "mexican food", "constraints" : {}, "translation" : "غذای مکزیکی", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "chinese food", "constraints" : {}, "translation" : "غذای چینی", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : "قرمز", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : "آبی", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : "زرد", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "black", "constraints" : {}, "translation" : "سیاه", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "white", "constraints" : {}, "translation" : "سفید", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"living_room_verb": [
+		{"surface_form" : "sitting", "constraints" : {}, "translation" : "نشسته است", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "talking", "constraints" : {}, "translation" : "حرفمیزنند", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : "می‌خواند", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "sleeping", "constraints" : {}, "translation" : "خوابیده است", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "laughing", "constraints" : {}, "translation" : "می‌خندد", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"gender": [
+		{"surface_form" : "masculine", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "feminine", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+	],
+	"age_dependent_name": [
+		{"surface_form" : "True", "constraints" : {"age_dependent_name" : "True"}, "translation" : ""},
+		{"surface_form" : "False", "constraints" : {"age_dependent_name" : "False"}, "translation" : ""}
+	]
+}}

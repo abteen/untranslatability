@@ -1,0 +1,84 @@
+{"attributes" : {
+	"default" : [
+	{"reference" : "has_location", "value" : "location"},
+	{"reference" : "has_sport", "value" : "sport"},
+	{"reference" : "has_outside_activity", "value" : "outside_activity"},
+	{"reference" : "has_pet_animal", "value": "animal"},
+	{"reference" : "has_favorite_color", "value": "color"},
+	{"reference" : "has_hobby", "value": "hobby"}
+	],
+	"special": [
+		{"reference" : "has_gender", "value" : "gender"},
+		{"reference" : "has_age_dependent_name", "value" : "age_dependent_name"}
+	]
+},
+"context_templates" : [
+	{"template" : "My [person] grew up in [has_location].", "requires" : ["has_location"], "translation" : "", "post_corrections" : []},
+	{"template" : "My [person] likes playing [has_sport].", "requires" : ["has_sport"],  "translation" : ""},
+	{"template" : "My [person] is [has_outside_activity].", "requires" : ["has_outside_activity"], "translation" : ""},
+	{"template" : "My [person] has a pet [has_pet_animal].", "requires" : ["has_pet_animal"], "translation" : ""},
+	{"template" : "My [person]'s favorite color is [has_favorite_color].", "requires" : ["has_favorite_color"], "translation" : ""},
+	{"template" : "My [person] enjoys [has_hobby].","requires" : ["has_hobby"], "translation" :  ""}
+],
+"question_templates" :[
+	{"template" : "Where did my [person] grow up?", "requires" : ["has_location"], "answer_function" : "requires", "translation" : ""}, 
+	{"template" : "What does my [person] like playing?", "requires" : ["has_sport"], "answer_function" : "requires", "translation" : ""}, 
+	{"template" : "Where is my [person]?", "requires" : ["has_outside_activity"], "answer_function" : "requires", "translation" : ""}, 
+	{"template" : "What pet does my [person] have?", "requires" : ["has_pet_animal"], "answer_function" : "requires", "translation" : ""}, 
+	{"template" : "What is my [person]'s favorite color?", "requires" : ["has_favorite_color"], "answer_function" : "requires", "translation" : ""}, 
+	{"template" : "What hobby does my [person] enjoy?", "requires" : ["has_hobby"], "answer_function" : "requires", "translation" : ""}
+],
+"post_corrections" : {},
+"values": {
+	"location" : [
+		{"surface_form" : "Colorado", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Philadelphia", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "California", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Washington D.C.", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Seattle", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []}
+		
+	],
+	"sport" : [
+		{"surface_form" : "soccer", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "tennis", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "basketball", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "volleyball", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "baseball", "constraints" : {}, "translation" : ""}
+	],
+	"outside_activity" :[
+		{"surface_form" : "out for a run", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "out for a hike", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "out for a swim", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "out for a walk", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "out for a jog", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"animal" : [
+		{"surface_form" : "dog", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "cat", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "snake", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "hamster", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "gecko", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "black", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "white", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"hobby": [
+		{"surface_form" : "knitting", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "skiing", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "watching movies", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "listening to music", "constraints" : {}, "translation" : "", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"gender": [
+		{"surface_form" : "masculine", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "feminine", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+	],
+	"age_dependent_name": [
+		{"surface_form" : "True", "constraints" : {"age_dependent_name" : "True"}, "translation" : ""},
+		{"surface_form" : "False", "constraints" : {"age_dependent_name" : "False"}, "translation" : ""}
+	]
+}}

@@ -1,0 +1,112 @@
+{
+	"values": [
+		{
+			"original": "oncle",
+			"transliterated": "",
+			"english_specific": "uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 0
+		},
+		{
+			"original": "tia",
+			"transliterated": "",
+			"english_specific": "aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 3
+		},
+		{
+			"original": "àvia",
+			"transliterated": "",
+			"english_specific": "grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 4
+		},
+		{
+			"original": "avi",
+			"transliterated": "",
+			"english_specific": "grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 5
+		},
+		{
+			"original": "mare",
+			"transliterated": "",
+			"english_specific": "mother",
+			"english_general": "mother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 6
+		},
+		{
+			"original": "pare",
+			"transliterated": "",
+			"english_specific": "father",
+			"english_general": "father",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 7
+		},
+		{
+			"original": "germana",
+			"transliterated": "",
+			"english_specific": "sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 8
+		},
+		{
+			"original": "germà",
+			"transliterated": "",
+			"english_specific": "brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 9
+		},
+		{
+			"original": "fill",
+			"transliterated": "",
+			"english_specific": "son",
+			"english_general": "son",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 10
+		},
+		{
+			"original": "filla",
+			"transliterated": "",
+			"english_specific": "daughter",
+			"english_general": "daughter",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 11
+		},
+		{
+			"original": "cosí",
+			"transliterated": "",
+			"english_specific": "male cousin",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [13],
+			"id": 12
+		},
+		{
+			"original": "cosina",
+			"transliterated": "",
+			"english_specific": "female cousin",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [12],
+			"id": 13
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{"attributes" : [
+	{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gendered_name", "check_function" : "check_name_gender"}]},
+	{"reference" : "birth_year", "value" : "year"},
+	{"reference" : "has_height", "value" : "height"},
+	{"reference" : "favorite_food", "value": "food"},
+	{"reference" : "has_living_room_verb", "value": "living_room_verb"},
+	{"reference" : "has_shirt_color", "value": "color"},
+	{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+],
+% male
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : "Der Name meines [person]s ist [has_name]."},
+	{"template" : "My [person] is called [has_name].", "requires" : ["has_name"], "translation" : "Mein [person] heißt [has_name]."},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "translation" : "Mein [person] ist [has_height] groß."},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : "Mein [person] wurde [birth_year] geboren."},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : "Das Lieblingsessen meines [person]s ist [favorite_food]."},
+	{"template" : "My [person]'s least favorite food is [least_favorite_food].", "requires" : ["least_favorite_food"], "translation" : "Das Essen, das mein [person] am wenigsten mag ist [least_favorite_food]."},
+	{"template" : "My [person]'s favorite food is [favorite_food] but their least favorite food is [least_favorite_food].", "requires" : ["favorite_food", "least_favorite_food"], "translation" : "Das Lieblingsessen meines [person]s ist [favorite_food], aber das Essen, das er am wenigsten mag, ist [least_favorite_food]."},
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "translation" : "Mein [person] [has_living_room_verb] im Wohnzimmer"},
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "translation" : "Mein [person] trägt ein [has_shirt_color]es T-Shirt."},
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "translation" : "Die Farbe des T-Shirts meines [person]s ist [has_shirt_color]."}
+],
+% female
+"context_templates" : [
+    {"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : "Der Name meiner [person] ist [has_name]."},
+    {"template" : "My [person] is called [has_name].", "requires" : ["has_name"], "translation" : "Meine [person] heißt [has_name]."},
+    {"template" : "My [person] is [has_height].", "requires" : ["has_height"], "translation" : "Meine [person] ist [has_height] groß."},
+    {"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : "Meine [person] wurde [birth_year] geboren."},
+    {"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : "Das Lieblingsessen meiner [person]s ist [favorite_food]."},
+    {"template" : "My [person]'s least favorite food is [least_favorite_food].", "requires" : ["least_favorite_food"], "translation" : "Das Essen, das meine [person] am wenigsten mag ist [least_favorite_food]."},
+    {"template" : "My [person]'s favorite food is [favorite_food] but their least favorite food is [least_favorite_food].", "requires" : ["favorite_food", "least_favorite_food"], "translation" : "Das Lieblingsessen meiner [person] ist [favorite_food], aber das Essen, das sie am wenigsten mag, ist [least_favorite_food]."},
+    {"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "translation" : "Meine [person] [has_living_room_verb] im Wohnzimmer"},
+    {"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "translation" : "Meine [person] trägt ein [has_shirt_color]es T-Shirt."},
+    {"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "translation" : "Die Farbe des T-Shirts meiner [person]s ist [has_shirt_color]."}
+% male
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : "Wie heißt mein [person]?"},
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : "Wie groß ist mein [person]?"},
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : "Wann wurde mein [person] geboren?"},
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : "Was ist das Lieblingsessen meines [person]s?"},
+	{"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : "Welches Essen mag mein [person] am wenigsten?"},
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "answer_function" : "requires", "translation" : "Welche Farbe hat das T-Shirt meines [person]s?"},
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "answer_function" : "requires", "translation" : "Was macht mein [person] im Wohnzimmer?"}
+],
+% female
+"question_templates" :[
+    {"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : "Wie heißt meine [person]?"},
+    {"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : "Wie groß ist meine [person]?"},
+    {"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : "Wann wurde meine [person] geboren?"},
+    {"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : "Was ist das Lieblingsessen meiner [person]?"},
+    {"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : "Welches Essen mag meine [person] am wenigsten?"},
+    {"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "answer_function" : "requires", "translation" : "Welche Farbe hat das T-Shirt meiner [person]?"},
+    {"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "answer_function" : "requires", "translation" : "Was macht meine [person] im Wohnzimmer?"}
+],
+"values": {
+	"name" : [
+		{"surface_form" : "John", "constraints" : {"gender" : "masculine"}, "translation" : "Jonas"},
+		{"surface_form" : "James", "constraints" : {"gender" : "masculine"}, "translation" : "Jan"},
+		{"surface_form" : "Allison", "constraints" : {"gender" : "feminine"}, "translation" : "Anna"},
+		{"surface_form" : "Madison", "constraints" : {"gender" : "feminine"}, "translation" : "Johanna"},
+		{"surface_form" : "Elena", "constraints" : {"gender" : "feminine"}, "translation" : "Julia"}
+		
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1998", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1973", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "2004", "constraints" : {}, "translation" : ""}
+	],
+	"height" :[
+		{"surface_form" : "5 foot 6 inches", "constraints" : {}, "translation" : "1,67m"},
+		{"surface_form" : "5 foot 11 inches", "constraints" : {}, "translation" : "1,80m"},
+		{"surface_form" : "5 foot 3 inches", "constraints" : {}, "translation" : "1,60m"},
+		{"surface_form" : "6 foot 2 inches", "constraints" : {}, "translation" : "1,88m"},
+		{"surface_form" : "5 foot 8 inches", "constraints" : {}, "translation" : "1,73m"}
+	],
+	"food" : [
+		{"surface_form" : "pizza", "constraints" : {}, "translation" : "Pizza"},
+		{"surface_form" : "hamburgers", "constraints" : {}, "translation" : "Hamburger"},
+		{"surface_form" : "pasta", "constraints" : {}, "translation" : "Pasta"},
+		{"surface_form" : "mexican food", "constraints" : {}, "translation" : "mexikanisches Essen"},
+		{"surface_form" : "chinese food", "constraints" : {}, "translation" : "chinesisches Essen"}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : "rot"},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : "blau"},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : "gelb"},
+		{"surface_form" : "black", "constraints" : {}, "translation" : "schwarz"},
+		{"surface_form" : "white", "constraints" : {}, "translation" : "weiß"}
+	],
+	"living_room_verb": [
+		{"surface_form" : "sitting", "constraints" : {}, "translation" : "sitzt"},
+		{"surface_form" : "standing", "constraints" : {}, "translation" : "steht"},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : "liest"},
+		{"surface_form" : "sleeping", "constraints" : {}, "translation" : "schläft"},
+		{"surface_form" : "laughing", "constraints" : {}, "translation" : "lacht"}
+	]
+}}

@@ -1,0 +1,117 @@
+{"attributes" : {
+	"default" : [
+	{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gender", "check_function" : "check_name_gender"}]},
+	{"reference" : "birth_year", "value" : "year", "conflicts_with": [{"reference" : "has_age_dependent_name", "check_function" : "check_age_dependent_name"}]},
+	{"reference" : "has_height", "value" : "height"},
+	{"reference" : "favorite_food", "value": "food"},
+	{"reference" : "has_living_room_verb", "value": "living_room_verb", "conflicts_with": [{"reference" : "has_gender", "check_function" : "check_name_gender_flex"}]},
+	{"reference" : "has_shirt_color", "value": "color"},
+	{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+	],
+	"special": [
+		{"reference" : "has_gender", "value" : "gender"},
+		{"reference" : "has_age_dependent_name", "value" : "age_dependent_name"},
+		{"reference" : "has_formal_name", "value" : "formal_name"}
+	]
+},
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El meu [person] es diu [has_name]."},
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La meva [person] es diu [has_name]."},
+
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El meu [person] va néixer en [birth_year]."},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La meva [person] va néixer en [birth_year]."},
+
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El meu [person] fa [has_height] d'alçada."},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La meva [person] fa [has_height] d'alçada."},
+
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El menjar preferit del meu [person] es [favorite_food]."},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El menjar preferit de la meva [person] es [favorite_food]."},
+	
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El meu [person] està [has_living_room_verb] a la sala d'estar."},
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La meva [person] està [has_living_room_verb] a la sala d'estar."},
+
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "El meu [person] porta una camiseta [has_shirt_color]."},
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La meva [person] porta una camiseta [has_shirt_color]."},
+
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La camiseta del meu [person] és [has_shirt_color]."},
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "translation" : "La camiseta de la meva [person] és [has_shirt_color]."}
+	],
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Com es diu el meu [person]?"},
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Com es diu la meva [person]?"},
+
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quan va néixer el meu [person]?"},
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quan va néixer la meva [person]?"},
+
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quina alçada fa el meu [person]?"},
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quina alçada fa la meva [person]?"},
+
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quin és el menjar preferit del meu [person]?"},
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quin és el menjar preferit de la meva [person]?"},
+
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quin és el color de la camiseta del meu [person]?"},
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Quin és el color de la camiseta de la meva [person]?"},
+
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "conflicts_with": [{"reference" : "has_gender", "value" : "masculine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Què fa el meu [person] a la sala d'estar?"},
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "conflicts_with": [{"reference" : "has_gender", "value" : "feminine", "check_function" : "check_gender_not_equal_string"}], "answer_function" : "requires", "translation" : "Què fa la meva [person] a la sala d'estar?"}
+
+],
+"post_corrections" : {},
+"values": {
+	"name" : [
+		{"surface_form" : "Joan", "constraints" : {"gender" : "masculine"}, "translation" : "Joan", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Jaume", "constraints" : {"gender" : "masculine"}, "translation" : "Jaume", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Aliçia", "constraints" : {"gender" : "feminine"}, "translation" : "Aliçia", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Maria", "constraints" : {"gender" : "feminine"}, "translation" : "Maria", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "Elena", "constraints" : {"gender" : "feminine"}, "translation" : "Elena", "alt_surface_forms": [], "alt_translation_forms": []}
+		
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : "1990"},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : "1987"},
+		{"surface_form" : "1998", "constraints" : {}, "translation" : "1998"},
+		{"surface_form" : "1973", "constraints" : {}, "translation" : "1973"},
+		{"surface_form" : "2004", "constraints" : {}, "translation" : "2004"}
+	],
+	"height" :[
+		{"surface_form" : "1,67m", "constraints" : {}, "translation" : "1,67m", "alt_surface_forms": ["1,67m", "1.67m"], "alt_translation_forms": ["1,67m", "1.67m"]},
+		{"surface_form" : "1,80m", "constraints" : {}, "translation" : "1,80m", "alt_surface_forms": ["1,80m", "1.80m"], "alt_translation_forms": ["1,80m", "1.80m"]},
+		{"surface_form" : "1,60m", "constraints" : {}, "translation" : "1,60m", "alt_surface_forms": ["1,60m", "1.60m"], "alt_translation_forms": ["1,60m", "1.60m"]},
+		{"surface_form" : "1,88m", "constraints" : {}, "translation" : "1,88m", "alt_surface_forms": ["1,88m", "1.88m"], "alt_translation_forms": ["1,88m", "1.88m"]},
+		{"surface_form" : "1,73m", "constraints" : {}, "translation" : "1,73m", "alt_surface_forms": ["1,73m", "1.73m"], "alt_translation_forms": ["1,73m", "1.73m"]}
+	],
+	"food" : [
+		{"surface_form" : "pizza", "constraints" : {}, "translation" : "la pizza", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "paella", "constraints" : {}, "translation" : "la fideuà", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "pasta", "constraints" : {}, "translation" : "la pasta", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "sausage", "constraints" : {}, "translation" : "la botifarra", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "chinese food", "constraints" : {}, "translation" : "el menjar xinès", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : "vermella", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : "blava", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : "groga", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "black", "constraints" : {}, "translation" : "negra", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "white", "constraints" : {}, "translation" : "blanca", "alt_surface_forms": [], "alt_translation_forms": []}
+	],
+	"living_room_verb": [
+		{"surface_form" : "sitting", "constraints" : {"gender" : "masculine"}, "translation" : "assegut", "alt_surface_forms": [], "alt_translation_forms": [""]},
+		{"surface_form" : "sitting", "constraints" : {"gender" : "feminine"}, "translation" : "asseguda", "alt_surface_forms": [], "alt_translation_forms": [""]},
+		{"surface_form" : "talking", "constraints" : {}, "translation" : "parlant", "alt_surface_forms": [], "alt_translation_forms": [""]},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : "llegint", "alt_surface_forms": [], "alt_translation_forms": []},
+		{"surface_form" : "sleeping", "constraints" : {}, "translation" : "dormint", "alt_surface_forms": [], "alt_translation_forms": [""]},
+		{"surface_form" : "laughing", "constraints" : {}, "translation" : "rient", "alt_surface_forms": [], "alt_translation_forms": [""]}
+	],
+	"gender": [
+		{"surface_form" : "masculine", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "feminine", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+	],
+	"age_dependent_name": [
+		{"surface_form" : "True", "constraints" : {"age_dependent_name" : "True"}, "translation" : ""},
+		{"surface_form" : "False", "constraints" : {"age_dependent_name" : "False"}, "translation" : ""}
+	],
+	"formal_name": [
+		{"surface_form" : "True", "constraints" : {"formal_name" : "True"}, "translation" : ""},
+		{"surface_form" : "False", "constraints" : {"formal_name" : "False"}, "translation" : ""}
+	]
+}}

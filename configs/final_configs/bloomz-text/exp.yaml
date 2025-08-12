@@ -1,0 +1,8 @@
+log_dir: logs/
+output_dir: bloomz_response
+output_name: ???
+sample_df: ???
+working_directory: outputs/
+checkpoint: bigscience/bloomz-7b1
+tokenizer_path: 
+translation_type: none

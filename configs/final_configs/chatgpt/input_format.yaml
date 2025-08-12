@@ -1,0 +1,3 @@
+system_prompt: "Answer the question using the given context. Respond with the letter corresponding to the correct answer choice."
+input_prompt: "If the answer is unclear, reply wih the option for 'not answerable'. Here is the example:\n"
+use_english_na_string: True

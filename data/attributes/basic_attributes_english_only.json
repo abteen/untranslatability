@@ -1,0 +1,45 @@
+{"attributes" : [
+	{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gendered_name", "check_function" : "check_name_gender"}]},
+	{"reference" : "birth_year", "value" : "year"},
+	{"reference" : "has_height", "value" : "height"},
+	{"reference" : "favorite_food", "value": "food"},
+	{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+],
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : ""},
+	{"template" : "My [person] is called [has_name].", "requires" : ["has_name"], "translation" : ""},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "translation" : ""},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : ""},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : ""},
+	{"template" : "My [person]'s least favorite food is [least_favorite_food].", "requires" : ["least_favorite_food"], "translation" : ""},
+	{"template" : "My [person]'s favorite food is [favorite_food] but their least favorite food is [least_favorite_food].", "requires" : ["favorite_food", "least_favorite_food"], "translation" : ""}
+],
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : ""}
+],
+"values": {
+	"name" : [
+		{"surface_form" : "Ali", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "Esmail", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "Ava", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1995", "constraints" : {}, "translation" : ""}
+	],
+	"height" :[
+		{"surface_form" : "5 foot 6 inches", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "5 foot 11 inches", "constraints" : {}, "translation" : ""}
+
+	],
+	"food" : [
+		{"surface_form" : "pizza", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "hamburgers", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "pasta", "constraints" : {}, "translation" : ""}
+	]
+}}

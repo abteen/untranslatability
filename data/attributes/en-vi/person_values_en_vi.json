@@ -1,0 +1,205 @@
+{
+	"values": [
+		{
+			"original": "Chú",
+			"transliterated": "",
+			"english_specific": "younger paternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [1, 2],
+			"id": 0
+		},
+		{
+			"original": "Cậu",
+			"transliterated": "",
+			"english_specific": "younger maternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [0, 2],
+			"id": 1
+		},
+		{
+			"original": "Cô",
+			"transliterated": "",
+			"english_specific": "younger paternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [4, 5],
+			"id": 3
+		},
+		{
+			"original": "Dì",
+			"transliterated": "",
+			"english_specific": "younger maternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [3, 5],
+			"id": 4
+		},
+		{
+			"original": "Bà nội",
+			"transliterated": "",
+			"english_specific": "paternal grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [7],
+			"id": 6
+		},
+		{
+			"original": "Bà ngoại",
+			"transliterated": "",
+			"english_specific": "maternal grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [6],
+			"id": 7
+		},
+		{
+			"original": "Ông nội",
+			"transliterated": "",
+			"english_specific": "paternal grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [9],
+			"id": 8
+		},
+		{
+			"original": "Ông ngoại",
+			"transliterated": "",
+			"english_specific": "maternal grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [8],
+			"id": 9
+		},
+		{
+			"original": "Mẹ",
+			"transliterated": "",
+			"english_specific": "mother",
+			"english_general": "mother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 10
+		},
+		{
+			"original": "Bố",
+			"transliterated": "",
+			"english_specific": "father",
+			"english_general": "father",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 11
+		},
+		{
+			"original": "Chị gái",
+			"transliterated": "",
+			"english_specific": "older sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [13],
+			"id": 12
+		},
+		{
+			"original": "Em gái",
+			"transliterated": "",
+			"english_specific": "younger sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [12],
+			"id": 13
+		},
+		{
+			"original": "Anh trai",
+			"transliterated": "",
+			"english_specific": "older brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [15],
+			"id": 14
+		},
+		{
+			"original": "Em trai",
+			"transliterated": "",
+			"english_specific": "younger brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [14],
+			"id": 15
+		},
+		{
+			"original": "Con trai",
+			"transliterated": "",
+			"english_specific": "son",
+			"english_general": "son",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 16
+		},
+		{
+			"original": "Con gái",
+			"transliterated": "",
+			"english_specific": "daughter",
+			"english_general": "daughter",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 17
+		}
+	],
+	"excluded" : [
+		{
+			"original": "Em họ",
+			"transliterated": "",
+			"english_specific": "Son of younger (relative to your father or mother) aunt/uncle",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [19, 20, 21],
+			"id": 18
+		},
+		{
+			"original": "Em họ",
+			"transliterated": "",
+			"english_specific": "Daughter of younger (relative to your father or mother) aunt/uncle",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [18, 20, 21],
+			"id": 19
+		},
+		{
+			"original": "Anh họ",
+			"transliterated": "",
+			"english_specific": "Son of older (relative to your father or mother) aunt/uncle",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [18, 19, 21],
+			"id": 20
+		},
+		{
+			"original": "Chị họ",
+			"transliterated": "",
+			"english_specific": "Daughter of older (relative to your father or mother) aunt/uncle",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [18, 19, 20],
+			"id": 21
+		},
+		{
+			"original": "Bác",
+			"transliterated": "",
+			"english_specific": "older paternal/maternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [3, 4],
+			"id": 5
+		},
+		{
+			"original": "Bác",
+			"transliterated": "",
+			"english_specific": "older paternal/maternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [1,1],
+			"id": 2
+		}
+	]
+
+}

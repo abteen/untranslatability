@@ -1,0 +1,184 @@
+{
+	"values": [
+		{
+			"original": "\u0639\u0645\u0648",
+			"transliterated": "amoo",
+			"english_specific": "paternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [1],
+			"id": 0
+		},
+		{
+			"original": "\u062f\u0627\u06cc\u06cc",
+			"transliterated": "daei",
+			"english_specific": "maternal uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [0],
+			"id": 1
+		},
+		{
+			"original": "\u062e\u0627\u0644\u0647",
+			"transliterated": "khaleh",
+			"english_specific": "maternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [3],
+			"id": 2
+		},
+		{
+			"original": "\u0639\u0645\u0647",
+			"transliterated": "ameh",
+			"english_specific": "paternal aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [2],
+			"id": 3
+		},
+		{
+			"original": "\u0645\u0627\u062f\u0631\u0628\u0632\u0631\u06af",
+			"transliterated": "madar bozorg",
+			"english_specific": "grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 4
+		},
+		{
+			"original": "\u067e\u062f\u0631\u0628\u0632\u0631\u06af",
+			"transliterated": "pedar bozorg",
+			"english_specific": "grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 5
+		},
+		{
+			"original": "\u0645\u0627\u062f\u0631",
+			"transliterated": "madar",
+			"english_specific": "mother",
+			"english_general": "mother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 6
+		},
+		{
+			"original": "\u067e\u062f\u0631",
+			"transliterated": "pedar",
+			"english_specific": "father",
+			"english_general": "father",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 7
+		},
+		{
+			"original": "\u062e\u0648\u0627\u0647\u0631",
+			"transliterated": "khahar",
+			"english_specific": "sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 8
+		},
+		{
+			"original": "\u0628\u0631\u0627\u062f\u0631",
+			"transliterated": "baradar",
+			"english_specific": "brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 9
+		},
+		{
+			"original": "\u067e\u0633\u0631",
+			"transliterated": "pesar",
+			"english_specific": "son",
+			"english_general": "son",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 10
+		},
+		{
+			"original": "\u062f\u062e\u062a\u0631",
+			"transliterated": "dokhtar",
+			"english_specific": "daughter",
+			"english_general": "daughter",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 11
+		},
+		{
+			"original": "\u067e\u0633\u0631\u062e\u0627\u0644\u0647",
+			"transliterated": "pesar khaleh",
+			"english_specific": "maternal aunt's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [13, 14, 15],
+			"id": 12
+		},
+		{
+			"original": "\u067e\u0633\u0631\u0639\u0645\u0648",
+			"transliterated": "pesar amoo",
+			"english_specific": "paternal uncle's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [12, 14, 15],
+			"id": 13
+		},
+		{
+			"original": "\u067e\u0633\u0631\u062f\u0627\u06cc\u06cc",
+			"transliterated": "pesar daei",
+			"english_specific": "maternal uncle's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [12, 13, 15],
+			"id": 14
+		},
+		{
+			"original": "\u067e\u0633\u0631\u0639\u0645\u0647",
+			"transliterated": "pesar ameh",
+			"english_specific": "paternal aunt's son",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [12, 13, 14],
+			"id": 15
+		},
+		{
+			"original": "\u062f\u062e\u062a\u0631\u062e\u0627\u0644\u0647",
+			"transliterated": "dokhtar khaleh",
+			"english_specific": "maternal aunt's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [17, 18, 19],
+			"id": 16
+		},
+		{
+			"original": "\u062f\u062e\u062a\u0631\u0639\u0645\u0648",
+			"transliterated": "dokhtar amoo",
+			"english_specific": "paternal uncle's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [16, 18, 19],
+			"id": 17
+		},
+		{
+			"original": "\u062f\u062e\u062a\u0631\u062f\u0627\u06cc\u06cc",
+			"transliterated": "dokhtar daei",
+			"english_specific": "maternal uncle's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [16, 17, 19],
+			"id": 18
+		},
+		{
+			"original": "\u062f\u062e\u062a\u0631\u0639\u0645\u0647",
+			"transliterated": "dokhtar ameh",
+			"english_specific": "paternal aunt's daughter",
+			"english_general": "cousin",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [16, 17, 18],
+			"id": 19
+		}
+	]
+}

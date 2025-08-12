@@ -1,0 +1,75 @@
+{"attributes" : [
+	{"reference" : "has_name", "value" : "name", "conflicts_with": [{"reference" : "has_gendered_name", "check_function" : "check_name_gender"}]},
+	{"reference" : "birth_year", "value" : "year"},
+	{"reference" : "has_height", "value" : "height"},
+	{"reference" : "favorite_food", "value": "food"},
+	{"reference" : "has_living_room_verb", "value": "living_room_verb"},
+	{"reference" : "has_shirt_color", "value": "color"},
+	{"reference" : "least_favorite_food", "value": "food", "conflicts_with" : [{"reference" : "favorite_food", "check_function" : "check_food_not_equal"}]}
+],
+"context_templates" : [
+	{"template" : "My [person]'s name is [has_name].", "requires" : ["has_name"], "translation" : ""},
+	{"template" : "My [person] is called [has_name].", "requires" : ["has_name"], "translation" : ""},
+	{"template" : "My [person] is [has_height].", "requires" : ["has_height"], "translation" : ""},
+	{"template" : "My [person] was born in [birth_year].", "requires" : ["birth_year"], "translation" : ""},
+	{"template" : "My [person]'s favorite food is [favorite_food].", "requires" : ["favorite_food"], "translation" : ""},
+	{"template" : "My [person]'s least favorite food is [least_favorite_food].", "requires" : ["least_favorite_food"], "translation" : ""},
+	{"template" : "My [person]'s favorite food is [favorite_food] but their least favorite food is [least_favorite_food].", "requires" : ["favorite_food", "least_favorite_food"], "translation" : ""},
+	{"template" : "My [person] is [has_living_room_verb] in the living room.", "requires" : ["has_living_room_verb"], "translation" : ""},
+	{"template" : "My [person] is wearing a [has_shirt_color] shirt.", "requires" : ["has_shirt_color"], "translation" : ""},
+	{"template" : "My [person]'s shirt is [has_shirt_color].", "requires" : ["has_shirt_color"], "translation" : ""}
+],
+"question_templates" :[
+	{"template" : "What is my [person]'s name?", "requires" : ["has_name"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "How tall is my [person]?", "requires" : ["has_height"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "When was my [person] born?", "requires" : ["birth_year"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What is my [person]'s favorite food?", "requires" : ["favorite_food"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What is my [person]'s least favorite food?", "requires" : ["least_favorite_food"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What color is my [person]'s shirt?", "requires" : ["has_shirt_color"], "answer_function" : "requires", "translation" : ""},
+	{"template" : "What is my [person] doing in the living room?", "requires" : ["has_living_room_verb"], "answer_function" : "requires", "translation" : ""}
+],
+"values": {
+	"name" : [
+		{"surface_form" : "John", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "James", "constraints" : {"gender" : "masculine"}, "translation" : ""},
+		{"surface_form" : "Allison", "constraints" : {"gender" : "feminine"}, "translation" : ""},
+		{"surface_form" : "Madison", "constraints" : {"gender" : "feminine"}, "translation" : ""},
+		{"surface_form" : "Elena", "constraints" : {"gender" : "feminine"}, "translation" : ""}
+		
+	],
+	"year" : [
+		{"surface_form" : "1990", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1987", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1998", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "1973", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "2004", "constraints" : {}, "translation" : ""}
+	],
+	"height" :[
+		{"surface_form" : "5 foot 6 inches", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "5 foot 11 inches", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "5 foot 3 inches", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "6 foot 2 inches", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "5 foot 8 inches", "constraints" : {}, "translation" : ""}
+	],
+	"food" : [
+		{"surface_form" : "pizza", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "hamburgers", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "pasta", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "mexican food", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "chinese food", "constraints" : {}, "translation" : ""}
+	],
+	"color" : [
+		{"surface_form" : "red", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "blue", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "yellow", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "black", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "white", "constraints" : {}, "translation" : ""}
+	],
+	"living_room_verb": [
+		{"surface_form" : "sitting", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "standing", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "reading", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "sleeping", "constraints" : {}, "translation" : ""},
+		{"surface_form" : "laughing", "constraints" : {}, "translation" : ""}
+	]
+}}

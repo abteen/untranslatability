@@ -1,0 +1,8 @@
+bloom_init:
+  device_map: 'auto'
+generation_config:
+  do_sample: True
+  max_new_tokens: 50
+  temperature: 0.3
+  top_p: 0.9
+max_batch_size: 4

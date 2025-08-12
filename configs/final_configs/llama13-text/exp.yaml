@@ -1,0 +1,7 @@
+log_dir: logs/
+output_dir: llama13-text_response/
+output_name: ???
+sample_df: ???
+working_directory: outputs/
+checkpoint_dir: /rc_scratch/abeb4417/llama_downloads/llama-2-13b-single/
+tokenizer_path: /rc_scratch/abeb4417/llama_downloads/tokenizer.model

@@ -1,0 +1,3 @@
+"I'm trying to answer a question in {language} using only the information found in the context below. The context consists of two sentences. Reply with the letter corresponding to the correct answer choice. If the answer is unclear, reply with the not answerable option. Here is the information:\n"
+"Answer the {language} question using the context. If the answer is unclear, reply wih the option for 'not answerable'. Here is the example:\n"
+"If the answer is unclear, reply wih the option for 'not answerable'. Here is the example:\n"

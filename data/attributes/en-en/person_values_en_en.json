@@ -1,0 +1,112 @@
+{
+	"values": [
+		{
+			"original": "uncle",
+			"transliterated": "",
+			"english_specific": "uncle",
+			"english_general": "uncle",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 0
+		},
+		{
+			"original": "aunt",
+			"transliterated": "aunt",
+			"english_specific": "aunt",
+			"english_general": "aunt",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 1
+		},
+		{
+			"original": "grandmother",
+			"transliterated": "grandmother",
+			"english_specific": "grandmother",
+			"english_general": "grandmother",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 2
+		},
+		{
+			"original": "grandfather",
+			"transliterated": "grandfather",
+			"english_specific": "grandfather",
+			"english_general": "grandfather",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 3
+		},
+		{
+			"original": "mother",
+			"transliterated": "mother",
+			"english_specific": "mother",
+			"english_general": "mother",
+			"special_attributes" : [{"has_gender": "feminine"}],
+			"conflict": [],
+			"id": 4
+		},
+		{
+			"original": "father",
+			"transliterated": "father",
+			"english_specific": "father",
+			"english_general": "father",
+			"special_attributes" : [{"has_gender": "masculine"}],
+			"conflict": [],
+			"id": 5
+		},
+		{
+			"original": "sister",
+			"transliterated": "sister",
+			"english_specific": "sister",
+			"english_general": "sister",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 6
+		},
+		{
+			"original": "brother",
+			"transliterated": "brother",
+			"english_specific": "brother",
+			"english_general": "brother",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 7
+		},
+		{
+			"original": "son",
+			"transliterated": "son",
+			"english_specific": "son",
+			"english_general": "son",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 8
+		},
+		{
+			"original": "daughter",
+			"transliterated": "daughter",
+			"english_specific": "daughter",
+			"english_general": "daughter",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 9
+		},
+		{
+			"original": "neice",
+			"transliterated": "neice",
+			"english_specific": "neice",
+			"english_general": "neice",
+			"special_attributes" : [{"has_gender": "feminine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 10
+		},
+		{
+			"original": "nephew",
+			"transliterated": "nephew",
+			"english_specific": "nephew",
+			"english_general": "nephew",
+			"special_attributes" : [{"has_gender": "masculine"}, {"has_age_dependent_name" : "True"}],
+			"conflict": [],
+			"id": 11
+		}
+	]
+}

@@ -1,0 +1,5 @@
+held_out_entity_ids : [2, 3, 13, 14, 19]
+held_out_template_ids: [0,3,6]
+english_general_dataset: /projects/abeb4417/untranslatability/generated_examples/general/en-fa/generated_output_en-1.tsv
+english_specific_dataset: /projects/abeb4417/untranslatability/generated_examples/en-fa/generated_output_en-1.tsv
+target_dataset: /projects/abeb4417/untranslatability/generated_examples/en-fa/generated_output_fa-1.tsv

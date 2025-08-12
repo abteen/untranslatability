@@ -1,0 +1,6 @@
+log_dir: logs/
+output_dir: chatgpt_response/
+output_name: ???
+sample_df: ???
+working_directory: outputs/
+translation_type: none
